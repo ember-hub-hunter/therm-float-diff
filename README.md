@@ -1,0 +1,1 @@
+Neovim floating terminal helper that reads gzipped thermal sensor logs and renders a unified diff between snapshots. Supports a -q flag to suppress status notices.
